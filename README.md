@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Dilan 👋
 
-<!--
-**diladev/diladev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer from Sulaymaniyah, Iraq — BCS (Software Engineering) with Honours,
+Universiti Teknologi Malaysia (via Qaiwan International University), Class of 2024.
+I build full-stack and mobile apps end to end — from Figma design to Dockerized
+deployment — and I'm currently transitioning toward machine learning.
 
-Here are some ideas to get you started:
+## 🔨 What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Backend:** NestJS, Express, Sequelize, PostgreSQL, Firebase, JWT auth, Docker
+**Mobile:** Flutter (Clean Architecture + BLoC), i18n/RTL support
+**Web:** Vue 3, Pinia, Vue Router
+**Learning now:** Machine learning fundamentals, PyTorch, FastAPI · German 🇩🇪
+
+## 🚗 Featured project — ParkEasy
+
+A parking finder & booking platform I designed and built solo:
+- **Mobile app** — Flutter, Clean Architecture + BLoC, English/Kurdish with full RTL
+- **API** — NestJS + Sequelize: auth (JWT refresh rotation), bookings, wallet, OTP, notifications
+- **Dashboards** — Vue 3 admin panel and garage-owner portal
+- 34 screens designed in Figma before a single line of UI code
+
+*Repos coming soon — currently preparing for public release.*
+
+## 📈 Currently
+
+- Solving LeetCode daily → [tracker](https://github.com/diladev/LeetCode-tracker)
+- Working through fast.ai and Karpathy's Neural Networks: Zero to Hero
+- Preparing applications for ML master's programs abroad
+
+## 💬 Reach me
+
+[LinkedIn](https://www.linkedin.com/in/dilan-barham/) · [Email](mailto:dilanbarham2@gmail.com)
